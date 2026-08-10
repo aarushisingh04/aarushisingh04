@@ -1,4 +1,4 @@
-i'm aarushi singh (alternatively @ <a href="https://github.com/aarushi-sarvam">aarushi-sarvam</a>), 
+i'm aarushi singh.
 
 **currently, i am**
 * highly interested in agentic memory, robotics and ai safety.
