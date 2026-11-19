@@ -6,6 +6,7 @@ i'm aarushi singh.
 * open to <a href="mailto:emailaarushihere@gmail.com">talk</a> about ml/data engineering and research.
 
 **previously, i**
+* have had research accepted in AI Safety @ ACM AIML Systems 2026 and ACM KDD Agentic Safety 2026.
 * was a swe intern @ microsoft (spark + <a href="https://learn.microsoft.com/en-us/fabric/data-engineering/native-execution-engine-overview?tabs=sparksql">native execution engine</a>) (2025)
 * was an ai safety fellow @ <a href="https://aialignment.mit.edu/">MIT AI Alignment</a>.
 * was a 2026 CS undergrad with a specialization in artificial intelligence and a gpa of 9.3 .
