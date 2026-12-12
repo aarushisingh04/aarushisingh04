@@ -2,7 +2,7 @@ i'm aarushi singh.
 
 **currently, i am**
 * highly interested in agentic memory, robotics and ai safety.
-* working on ML @ <a href="https://www.sarvam.ai/">sarvam</a>.
+* working as an <a href="https://www.sarvam.ai/">MLE</a>.
 * open to <a href="mailto:emailaarushihere@gmail.com">talk</a> about ml/data engineering and research.
 
 **previously, i**
